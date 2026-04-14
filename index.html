@@ -1,0 +1,3754 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description"
+        content="NPNG Tech Works – India's premier Zoho customization, automation & business solutions partner." />
+    <title>NPNG Tech Works | Zoho Experts & Business Automation India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <style>
+        :root {
+            --bg0: #07050F;
+            --bg1: #0D0919;
+            --bg2: #130D22;
+            --bgc: rgba(19, 13, 34, .82);
+            --bgl: rgba(138, 92, 255, .06);
+            --bglh: rgba(138, 92, 255, .11);
+            --v: #8A5CFF;
+            --vl: #AA82FF;
+            --vd: #5B2FD9;
+            --vdim: rgba(138, 92, 255, .14);
+            --pglow: rgba(138, 92, 255, .22);
+            --cream: #F5F0FF;
+            --amb: #E8C46A;
+            --t1: #F0EBFF;
+            --t2: #9B8FC0;
+            --t3: #4E4670;
+            --br: rgba(138, 92, 255, .16);
+            --brh: rgba(138, 92, 255, .45);
+            --sg: 0 0 50px rgba(138, 92, 255, .2);
+            --sc: 0 8px 48px rgba(0, 0, 0, .6);
+            --gb: linear-gradient(135deg, #8A5CFF 0%, #5B2FD9 100%);
+            --gv: linear-gradient(135deg, #AA82FF 0%, #8A5CFF 60%, #5B2FD9 100%);
+            --gw: linear-gradient(135deg, #E8C46A 0%, #C87CE0 100%);
+            --gh: radial-gradient(ellipse 80% 55% at 50% -5%, rgba(138, 92, 255, .25) 0%, transparent 65%), radial-gradient(ellipse 45% 35% at 85% 85%, rgba(91, 47, 217, .16) 0%, transparent 55%);
+            --nav: rgba(7, 5, 15, .9);
+            --ease: cubic-bezier(.23, 1, .32, 1);
+            --t: all .4s cubic-bezier(.23, 1, .32, 1);
+        }
+
+        [data-theme="light"] {
+            --bg0: #F7F4FF;
+            --bg1: #EDE7FF;
+            --bg2: #E3DAFF;
+            --bgc: rgba(255, 255, 255, .94);
+            --bgl: rgba(91, 47, 217, .05);
+            --bglh: rgba(91, 47, 217, .09);
+            --v: #5B2FD9;
+            --vl: #7B52F0;
+            --vd: #3D1FA8;
+            --vdim: rgba(91, 47, 217, .1);
+            --pglow: rgba(91, 47, 217, .12);
+            --cream: #2D1060;
+            --amb: #B8860B;
+            --t1: #150A2E;
+            --t2: #3D2E6A;
+            --t3: #8070AA;
+            --br: rgba(91, 47, 217, .16);
+            --brh: rgba(91, 47, 217, .45);
+            --sg: 0 0 40px rgba(91, 47, 217, .14);
+            --sc: 0 4px 32px rgba(21, 10, 46, .12);
+            --gb: linear-gradient(135deg, #5B2FD9 0%, #3D1FA8 100%);
+            --gv: linear-gradient(135deg, #7B52F0 0%, #5B2FD9 100%);
+            --gw: linear-gradient(135deg, #B8860B 0%, #8A30B0 100%);
+            --gh: radial-gradient(ellipse 80% 55% at 50% -5%, rgba(91, 47, 217, .1) 0%, transparent 65%), radial-gradient(ellipse 45% 35% at 85% 85%, rgba(61, 31, 168, .08) 0%, transparent 55%);
+            --nav: rgba(247, 244, 255, .92);
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg0);
+            color: var(--t1);
+            overflow-x: hidden;
+            transition: background .5s ease, color .5s ease
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        img {
+            max-width: 100%
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-family: inherit
+        }
+
+        body.ttx * {
+            transition: background .5s ease, color .5s ease, border-color .5s ease, box-shadow .5s ease !important
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg0)
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--v);
+            border-radius: 4px
+        }
+
+        #pc {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            opacity: .5
+        }
+
+        /* SCROLL PROGRESS */
+        #sp {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background: var(--gv);
+            z-index: 2000;
+            width: 0%;
+            transition: width .1s linear
+        }
+
+        /* NAV */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: 72px;
+            padding: 0 2.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--nav);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom: 1px solid var(--br);
+            transition: var(--t)
+        }
+
+        .nav.sc2 {
+            height: 62px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, .4)
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: -.3px
+        }
+
+        .limg {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+            display: block;
+            box-shadow: 0 0 16px rgba(138, 92, 255, .4)
+        }
+
+        .lw {
+            color: var(--t1)
+        }
+
+        .lw span {
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .nls {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none
+        }
+
+        .nls a {
+            font-size: .85rem;
+            font-weight: 500;
+            letter-spacing: .3px;
+            color: var(--t2);
+            transition: color .3s;
+            position: relative
+        }
+
+        .nls a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            right: 0;
+            height: 1.5px;
+            background: var(--gv);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .3s var(--ease)
+        }
+
+        .nls a:hover {
+            color: var(--t1)
+        }
+
+        .nls a:hover::after,
+        .nls a.active::after {
+            transform: scaleX(1)
+        }
+
+        .nls a.active {
+            color: var(--t1)
+        }
+
+        .nr {
+            display: flex;
+            align-items: center;
+            gap: 1rem
+        }
+
+        .tgl {
+            width: 44px;
+            height: 24px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            padding: 2px 3px;
+            cursor: pointer;
+            transition: var(--t)
+        }
+
+        .tglk {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--gb);
+            transition: transform .4s cubic-bezier(.34, 1.56, .64, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px
+        }
+
+        [data-theme="light"] .tglk {
+            transform: translateX(20px)
+        }
+
+        .bcta {
+            padding: 9px 22px;
+            background: var(--gb);
+            color: #fff;
+            border-radius: 8px;
+            font-size: .84rem;
+            font-weight: 600;
+            letter-spacing: .3px;
+            transition: var(--t);
+            position: relative;
+            overflow: hidden
+        }
+
+        .bcta::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, .14);
+            opacity: 0;
+            transition: opacity .3s
+        }
+
+        .bcta:hover::after {
+            opacity: 1
+        }
+
+        .bcta:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 28px rgba(138, 92, 255, .4)
+        }
+
+        .hbg {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer
+        }
+
+        .hbg span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background: var(--t1);
+            border-radius: 2px;
+            transition: var(--t)
+        }
+
+        .mmenu {
+            display: none;
+            position: fixed;
+            top: 72px;
+            left: 0;
+            right: 0;
+            background: var(--nav);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--br);
+            padding: 1.5rem 2rem;
+            z-index: 999;
+            transform: translateY(-10px);
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--t)
+        }
+
+        .mmenu.open {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            transform: translateY(0);
+            opacity: 1;
+            pointer-events: all
+        }
+
+        .mmenu a {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--t2);
+            padding: .5rem 0;
+            border-bottom: 1px solid var(--br);
+            transition: color .3s
+        }
+
+        .mmenu a:hover {
+            color: var(--v)
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 130px 2rem 90px;
+            overflow: hidden
+        }
+
+        .hbgg {
+            position: absolute;
+            inset: 0;
+            background: var(--gh);
+            pointer-events: none
+        }
+
+        .hgr {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(var(--br) 1px, transparent 1px), linear-gradient(90deg, var(--br) 1px, transparent 1px);
+            background-size: 65px 65px;
+            mask-image: radial-gradient(ellipse 75% 75% at center, black 25%, transparent 78%);
+            pointer-events: none
+        }
+
+        .hcon {
+            position: relative;
+            z-index: 2;
+            max-width: 900px
+        }
+
+        .ht {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(3rem, 7.5vw, 5.8rem);
+            font-weight: 700;
+            line-height: 1.04;
+            letter-spacing: -2px;
+            margin-bottom: 1.6rem;
+            opacity: 0;
+            animation: hIn 1s ease .25s forwards
+        }
+
+        .ht .ln {
+            display: block;
+            overflow: hidden
+        }
+
+        .ht .gt {
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .ht .gw {
+            background: var(--gw);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .hsb {
+            font-size: clamp(.95rem, 2vw, 1.1rem);
+            font-weight: 400;
+            color: var(--t2);
+            max-width: 560px;
+            margin: 0 auto 2.8rem;
+            line-height: 1.75;
+            opacity: 0;
+            animation: fU 1s ease .65s forwards
+        }
+
+        .hact {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fU 1s ease .85s forwards
+        }
+
+        .bp {
+            padding: 14px 34px;
+            background: var(--gb);
+            color: #fff;
+            border-radius: 10px;
+            font-size: .95rem;
+            font-weight: 600;
+            letter-spacing: .3px;
+            transition: var(--t);
+            position: relative;
+            overflow: hidden
+        }
+
+        .bp::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, .18);
+            opacity: 0;
+            transition: opacity .3s
+        }
+
+        .bp:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 44px rgba(138, 92, 255, .38)
+        }
+
+        .bp:hover::before {
+            opacity: 1
+        }
+
+        .bg2 {
+            padding: 14px 34px;
+            background: var(--bgl);
+            color: var(--t1);
+            border-radius: 10px;
+            font-size: .95rem;
+            font-weight: 600;
+            letter-spacing: .3px;
+            border: 1px solid var(--br);
+            transition: var(--t);
+            backdrop-filter: blur(10px)
+        }
+
+        .bg2:hover {
+            border-color: var(--brh);
+            background: var(--bglh);
+            transform: translateY(-3px)
+        }
+
+        .hsts {
+            display: flex;
+            gap: 3.5rem;
+            justify-content: center;
+            margin-top: 4.5rem;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fU 1s ease 1.05s forwards
+        }
+
+        .hstn {
+            font-family: 'Fraunces', serif;
+            font-size: 2.4rem;
+            font-weight: 700;
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1
+        }
+
+        .hstl {
+            font-size: .72rem;
+            color: var(--t3);
+            margin-top: 4px;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+            font-weight: 500
+        }
+
+        .hscr {
+            position: absolute;
+            bottom: -.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            opacity: .5;
+            animation: fIn 1s ease 1.5s forwards
+        }
+
+        .hscr span {
+            font-size: .68rem;
+            color: var(--t3);
+            letter-spacing: 2px;
+            text-transform: uppercase
+        }
+
+        .sl {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(transparent, var(--v));
+            animation: sA 2s ease infinite
+        }
+
+        @keyframes sA {
+            0% {
+                transform: scaleY(0);
+                transform-origin: top
+            }
+
+            50% {
+                transform: scaleY(1);
+                transform-origin: top
+            }
+
+            51% {
+                transform: scaleY(1);
+                transform-origin: bottom
+            }
+
+            100% {
+                transform: scaleY(0);
+                transform-origin: bottom
+            }
+        }
+
+        /* MARQUEE */
+        .mqs {
+            padding: 2.8rem 0;
+            border-top: 1px solid var(--br);
+            border-bottom: 1px solid var(--br);
+            overflow: hidden;
+            position: relative;
+            z-index: 2
+        }
+
+        .mql {
+            text-align: center;
+            font-size: .68rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--t3);
+            margin-bottom: 1.4rem;
+            font-weight: 500
+        }
+
+        .mqt {
+            display: flex;
+            white-space: nowrap
+        }
+
+        .mqi {
+            display: flex;
+            gap: 3.5rem;
+            animation: mq 28s linear infinite;
+            flex-shrink: 0
+        }
+
+        .mqitem {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 7px 20px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 100px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: .78rem;
+            font-weight: 500;
+            color: var(--t2);
+            white-space: nowrap;
+            transition: var(--t)
+        }
+
+        .mqitem:hover {
+            color: var(--v);
+            border-color: var(--brh)
+        }
+
+        @keyframes mq {
+            0% {
+                transform: translateX(0)
+            }
+
+            100% {
+                transform: translateX(-50%)
+            }
+        }
+
+        /* SECTIONS */
+        section {
+            position: relative;
+            z-index: 2
+        }
+
+        .si {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem
+        }
+
+        .stag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: .68rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: var(--v);
+            margin-bottom: 1rem
+        }
+
+        .stag::before {
+            content: '';
+            width: 18px;
+            height: 1.5px;
+            background: var(--v)
+        }
+
+        .stit {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+            font-weight: 700;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 1rem
+        }
+
+        .stit .g {
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .ssub {
+            font-size: 1rem;
+            color: var(--t2);
+            line-height: 1.75;
+            max-width: 560px;
+            font-weight: 400
+        }
+
+        /* ===== ABOUT (FIXED) ===== */
+        .abs {
+            padding: 100px 0;
+            background: var(--bg1)
+        }
+
+        .abg {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center
+        }
+
+        .avis {
+            position: relative;
+            padding-bottom: 50px;
+            padding-right: 40px
+        }
+
+        .aorb {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(138, 92, 255, .1) 0%, transparent 70%);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 0
+        }
+
+        .acm {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 24px;
+            padding: 2.5rem;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: visible;
+            z-index: 1
+        }
+
+        .acm::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gv);
+            border-radius: 24px 24px 0 0
+        }
+
+        .acm h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem
+        }
+
+        .acm h3 em {
+            color: var(--vl);
+            font-style: italic
+        }
+
+        .acm p {
+            font-size: .875rem;
+            color: var(--t2);
+            line-height: 1.75;
+            font-weight: 400
+        }
+
+        .mrow {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem
+        }
+
+        .mbox {
+            padding: 1.1rem;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 12px;
+            text-align: center
+        }
+
+        .mnum {
+            font-family: 'Fraunces', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .mlbl {
+            font-size: .72rem;
+            color: var(--t3);
+            margin-top: 2px;
+            font-weight: 500
+        }
+
+        .acf {
+            position: absolute;
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 16px;
+            padding: 1.1rem 1.4rem;
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: var(--sc);
+            z-index: 2
+        }
+
+        .acf1 {
+            bottom: 0;
+            right: 0;
+            animation: fcard 4s ease infinite
+        }
+
+        .acf2 {
+            top: -20px;
+            left: -20px;
+            animation: fcard 4s ease -2s infinite
+        }
+
+        @keyframes fcard {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-8px)
+            }
+        }
+
+        .fic {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0
+        }
+
+        .fi1 {
+            background: var(--vdim)
+        }
+
+        .fi2 {
+            background: rgba(232, 196, 106, .14)
+        }
+
+        .ftxt {
+            font-size: .78rem
+        }
+
+        .ftxt strong {
+            display: block;
+            font-weight: 700;
+            font-size: .88rem
+        }
+
+        .ftxt span {
+            color: var(--t3)
+        }
+
+        .abtxt .ssub {
+            max-width: none;
+            margin-bottom: 1.5rem
+        }
+
+        .flist {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: .9rem
+        }
+
+        .fli {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: .9rem;
+            color: var(--t2);
+            font-weight: 400
+        }
+
+        .fck {
+            width: 22px;
+            height: 22px;
+            border-radius: 6px;
+            background: var(--vdim);
+            color: var(--v);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .78rem;
+            flex-shrink: 0;
+            margin-top: 1px
+        }
+
+        /* WHY */
+        .whs {
+            padding: 100px 0
+        }
+
+        .whd {
+            text-align: center;
+            margin-bottom: 5rem
+        }
+
+        .whd .ssub {
+            margin: 0 auto
+        }
+
+        .whg {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem
+        }
+
+        .wc {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: hidden;
+            transition: var(--t);
+            cursor: default
+        }
+
+        .wc::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gb);
+            opacity: 0;
+            transition: opacity .4s;
+            z-index: 0
+        }
+
+        .wc:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--sg);
+            border-color: var(--brh)
+        }
+
+        .wc:hover::before {
+            opacity: .05
+        }
+
+        .wc>* {
+            position: relative;
+            z-index: 1
+        }
+
+        .wic {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 1.2rem;
+            transition: var(--t)
+        }
+
+        .wc:hover .wic {
+            background: var(--vdim);
+            border-color: var(--v)
+        }
+
+        .wc h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: .6rem
+        }
+
+        .wc p {
+            font-size: .875rem;
+            color: var(--t2);
+            line-height: 1.7;
+            font-weight: 400
+        }
+
+        .ss {
+            margin-top: 5rem;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: var(--br);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            overflow: hidden
+        }
+
+        .sb {
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            background: var(--bgc);
+            transition: var(--t)
+        }
+
+        .sb:hover {
+            background: var(--bglh)
+        }
+
+        .sbn {
+            font-family: 'Fraunces', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            line-height: 1;
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .sbl {
+            font-size: .75rem;
+            color: var(--t3);
+            margin-top: 6px;
+            text-transform: uppercase;
+            letter-spacing: .8px;
+            font-weight: 500
+        }
+
+        /* SERVICES */
+        .svs {
+            padding: 100px 0;
+            background: var(--bg1)
+        }
+
+        .svh {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 4.5rem;
+            flex-wrap: wrap;
+            gap: 2rem
+        }
+
+        .svg {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.8rem
+        }
+
+        .svc {
+            border-radius: 20px;
+            overflow: hidden;
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            transition: var(--t);
+            cursor: default;
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column
+        }
+
+        .svc:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--sg);
+            border-color: var(--brh)
+        }
+
+        .svvis {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0
+        }
+
+        .svvb {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            transition: transform .5s var(--ease)
+        }
+
+        .svc:hover .svvb {
+            transform: scale(1.06)
+        }
+
+        .svvp {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            opacity: .18;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            background-size: 40px 40px
+        }
+
+        .svvi {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4.5rem
+        }
+
+        .svvlbl {
+            position: absolute;
+            bottom: 12px;
+            left: 16px;
+            z-index: 3;
+            background: rgba(0, 0, 0, .38);
+            backdrop-filter: blur(8px);
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: .68rem;
+            font-weight: 600;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, .9);
+            font-family: 'JetBrains Mono', monospace
+        }
+
+        .svbd {
+            padding: 1.6rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column
+        }
+
+        .svnm {
+            font-family: 'Fraunces', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: .5rem
+        }
+
+        .svdc {
+            font-size: .83rem;
+            color: var(--t2);
+            line-height: 1.7;
+            flex: 1;
+            font-weight: 400
+        }
+
+        .svlk {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 1.2rem;
+            font-size: .78rem;
+            font-weight: 600;
+            color: var(--v);
+            letter-spacing: .3px;
+            transition: color .3s
+        }
+
+        .svlk::after {
+            content: '→';
+            transition: transform .3s
+        }
+
+        .svc:hover .svlk::after {
+            transform: translateX(4px)
+        }
+
+        /* ===== INDUSTRIES (INTERACTIVE) ===== */
+        .inds {
+            padding: 100px 0
+        }
+
+        .indh {
+            text-align: center;
+            margin-bottom: 4rem
+        }
+
+        .indh .ssub {
+            margin: 0 auto
+        }
+
+        .indg {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.4rem
+        }
+
+        .indc {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            padding: 1.8rem 1.4rem;
+            text-align: center;
+            transition: var(--t);
+            cursor: pointer;
+            backdrop-filter: blur(20px);
+            position: relative
+        }
+
+        .indc:hover {
+            transform: translateY(-6px);
+            border-color: var(--brh);
+            box-shadow: var(--sg)
+        }
+
+        .indc.active {
+            border-color: var(--v);
+            box-shadow: 0 0 0 2px var(--v), var(--sg);
+            transform: translateY(-4px)
+        }
+
+        .indico {
+            font-size: 2.1rem;
+            margin-bottom: .9rem;
+            display: block
+        }
+
+        .indnm {
+            font-family: 'Fraunces', serif;
+            font-size: .95rem;
+            font-weight: 600;
+            margin-bottom: .4rem
+        }
+
+        .inddsc {
+            font-size: .76rem;
+            color: var(--t3);
+            line-height: 1.6;
+            font-weight: 400
+        }
+
+        .indc-arr {
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 12px;
+            opacity: 0;
+            transition: opacity .3s
+        }
+
+        .indc.active .indc-arr {
+            opacity: 1
+        }
+
+        .indc-arr::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 12px solid var(--v)
+        }
+
+        /* Industry Detail Panel */
+        .ind-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .6s cubic-bezier(.23, 1, .32, 1), opacity .4s ease;
+            opacity: 0;
+            margin-top: 1.5rem;
+        }
+
+        .ind-panel.open {
+            max-height: 500px;
+            opacity: 1
+        }
+
+        .ind-panel-inner {
+            background: var(--bgc);
+            border: 1px solid var(--brh);
+            border-radius: 24px;
+            padding: 2.5rem;
+            backdrop-filter: blur(20px);
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ind-panel-inner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gv)
+        }
+
+        .ind-vis {
+            border-radius: 16px;
+            overflow: hidden;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            position: relative;
+            flex-shrink: 0
+        }
+
+        .ind-vis-bg {
+            position: absolute;
+            inset: 0
+        }
+
+        .ind-vis-pat {
+            position: absolute;
+            inset: 0;
+            opacity: .15;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            background-size: 40px 40px
+        }
+
+        .ind-vis-ico {
+            position: relative;
+            z-index: 1;
+            font-size: 4.5rem
+        }
+
+        .ind-content {}
+
+        .ind-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--t);
+            font-size: 1rem;
+            color: var(--t2)
+        }
+
+        .ind-close:hover {
+            background: var(--vdim);
+            color: var(--v);
+            border-color: var(--v)
+        }
+
+        .ind-tag {
+            font-size: .68rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--v);
+            margin-bottom: .6rem
+        }
+
+        .ind-title {
+            font-family: 'Fraunces', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: .8rem
+        }
+
+        .ind-desc {
+            font-size: .875rem;
+            color: var(--t2);
+            line-height: 1.75;
+            margin-bottom: 1.2rem
+        }
+
+        .ind-cases {
+            display: flex;
+            flex-direction: column;
+            gap: .7rem;
+            margin-bottom: 1.2rem
+        }
+
+        .ind-case {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: .83rem;
+            color: var(--t2)
+        }
+
+        .ind-case-ico {
+            width: 28px;
+            height: 28px;
+            border-radius: 7px;
+            background: var(--vdim);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: .8rem
+        }
+
+        .ind-case-body strong {
+            display: block;
+            font-size: .83rem;
+            font-weight: 600;
+            color: var(--t1)
+        }
+
+        .ind-prods {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 1.2rem
+        }
+
+        .ind-prod {
+            padding: 3px 10px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 100px;
+            font-size: .68rem;
+            font-weight: 600;
+            color: var(--v);
+            font-family: 'JetBrains Mono', monospace
+        }
+
+        .ind-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 9px 20px;
+            background: var(--gb);
+            color: #fff;
+            border-radius: 8px;
+            font-size: .82rem;
+            font-weight: 600;
+            transition: var(--t)
+        }
+
+        .ind-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(138, 92, 255, .35)
+        }
+
+        /* PORTFOLIO */
+        .pts {
+            padding: 100px 0;
+            background: var(--bg1)
+        }
+
+        .pth {
+            text-align: center;
+            margin-bottom: 4rem
+        }
+
+        .ptg {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem
+        }
+
+        .pc2 {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: var(--t);
+            cursor: default;
+            backdrop-filter: blur(20px)
+        }
+
+        .pc2:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--sg);
+            border-color: var(--brh)
+        }
+
+        .pv2 {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            position: relative;
+            overflow: hidden
+        }
+
+        .pv2::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 50%, var(--bgc) 100%)
+        }
+
+        .pbd {
+            padding: 1.8rem
+        }
+
+        .ptgs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 1rem
+        }
+
+        .ptag2 {
+            padding: 3px 10px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 100px;
+            font-size: .68rem;
+            font-weight: 600;
+            color: var(--v);
+            font-family: 'JetBrains Mono', monospace
+        }
+
+        .ptit2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: .5rem
+        }
+
+        .pdsc {
+            font-size: .83rem;
+            color: var(--t2);
+            line-height: 1.7;
+            font-weight: 400
+        }
+
+        /* TESTIMONIALS */
+        .tss {
+            padding: 100px 0
+        }
+
+        .tsh {
+            text-align: center;
+            margin-bottom: 4rem
+        }
+
+        .tsg {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem
+        }
+
+        .tc {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(20px);
+            transition: var(--t);
+            cursor: default
+        }
+
+        .tc:hover {
+            transform: translateY(-4px);
+            border-color: var(--brh);
+            box-shadow: var(--sg)
+        }
+
+        .tqt {
+            font-size: 2.8rem;
+            font-family: 'Fraunces', serif;
+            font-style: italic;
+            background: var(--gv);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: .8rem
+        }
+
+        .tstr {
+            color: #F0C040;
+            font-size: .85rem;
+            margin-bottom: .9rem;
+            letter-spacing: 2px
+        }
+
+        .ttxt {
+            font-size: .875rem;
+            color: var(--t2);
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-weight: 400
+        }
+
+        .tau {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .tav {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .9rem;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0
+        }
+
+        .tnm {
+            font-weight: 700;
+            font-size: .88rem;
+            font-family: 'Fraunces', serif
+        }
+
+        .trl {
+            font-size: .72rem;
+            color: var(--t3)
+        }
+
+        /* ===== CONTACT (ENHANCED) ===== */
+        .cts {
+            padding: 100px 0;
+            background: var(--bg1)
+        }
+
+        .ctg {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 5rem;
+            align-items: start
+        }
+
+        .cti .ssub {
+            max-width: none;
+            margin-bottom: 2.5rem
+        }
+
+        .cdets {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2.5rem
+        }
+
+        .cdet {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 1rem 1.2rem;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 12px;
+            font-size: .88rem;
+            transition: var(--t)
+        }
+
+        .cdet:hover {
+            border-color: var(--brh);
+            background: var(--bglh)
+        }
+
+        .cdico {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: var(--vdim);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .95rem;
+            flex-shrink: 0
+        }
+
+        .cdlbl {
+            font-weight: 600;
+            font-size: .86rem;
+            margin-bottom: 2px
+        }
+
+        .cdval {
+            color: var(--t2);
+            font-size: .8rem
+        }
+
+        .csoc {
+            display: flex;
+            gap: 10px
+        }
+
+        .sbtn {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .95rem;
+            transition: var(--t);
+            cursor: pointer
+        }
+
+        .sbtn:hover {
+            background: var(--vdim);
+            border-color: var(--v);
+            transform: translateY(-2px)
+        }
+
+        .cfw {
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 24px;
+            padding: 2.5rem;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: hidden
+        }
+
+        .cfw::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gv)
+        }
+
+        .cfw h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem
+        }
+
+        .fr {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem
+        }
+
+        .fg {
+            margin-bottom: 1.2rem
+        }
+
+        .fl {
+            display: block;
+            font-size: .74rem;
+            font-weight: 600;
+            color: var(--t2);
+            letter-spacing: .5px;
+            margin-bottom: 6px;
+            text-transform: uppercase
+        }
+
+        .fi,
+        .fse,
+        .fta {
+            width: 100%;
+            padding: 12px 16px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 10px;
+            color: var(--t1);
+            font-size: .875rem;
+            font-family: 'Outfit', sans-serif;
+            outline: none;
+            transition: border-color .3s, box-shadow .3s
+        }
+
+        .fi:focus,
+        .fse:focus,
+        .fta:focus {
+            border-color: var(--v);
+            box-shadow: 0 0 0 3px rgba(138, 92, 255, .14)
+        }
+
+        .fi.err {
+            border-color: #ef4444;
+            box-shadow: 0 0 0 3px rgba(239, 68, 68, .14)
+        }
+
+        .fse {
+            appearance: none;
+            cursor: pointer
+        }
+
+        .fta {
+            resize: vertical;
+            min-height: 110px
+        }
+
+        .fi::placeholder,
+        .fta::placeholder {
+            color: var(--t3)
+        }
+
+        .req-hint {
+            font-size: .72rem;
+            color: var(--t3);
+            margin-bottom: 1rem;
+            padding: 8px 12px;
+            background: rgba(138, 92, 255, .06);
+            border: 1px solid rgba(138, 92, 255, .14);
+            border-radius: 8px
+        }
+
+        .req-hint span {
+            color: var(--v);
+            font-weight: 600
+        }
+
+        .ferr {
+            font-size: .72rem;
+            color: #ef4444;
+            margin-top: 4px;
+            display: none
+        }
+
+        .ferr.show {
+            display: block
+        }
+
+        .bsub {
+            width: 100%;
+            padding: 15px 32px;
+            background: var(--gb);
+            color: #fff;
+            border-radius: 10px;
+            font-size: .95rem;
+            font-weight: 600;
+            letter-spacing: .3px;
+            transition: var(--t);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px
+        }
+
+        .bsub:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 40px rgba(138, 92, 255, .38)
+        }
+
+        .bsub:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+            transform: none
+        }
+
+        /* FOOTER */
+        .ftr {
+            border-top: 1px solid var(--br);
+            padding: 4rem 0 2rem;
+            background: var(--bg0)
+        }
+
+        .ftg {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.3fr;
+            gap: 3rem;
+            margin-bottom: 3rem
+        }
+
+        .fbrd p {
+            font-size: .83rem;
+            color: var(--t2);
+            line-height: 1.75;
+            margin-top: 1rem;
+            max-width: 280px;
+            font-weight: 400
+        }
+
+        .fc4 h4 {
+            font-size: .72rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--t3);
+            margin-bottom: 1.2rem
+        }
+
+        .fls {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: .6rem
+        }
+
+        .fls a {
+            font-size: .83rem;
+            color: var(--t2);
+            transition: color .3s;
+            font-weight: 400
+        }
+
+        .fls a:hover {
+            color: var(--v)
+        }
+
+        .fnl p {
+            font-size: .81rem;
+            color: var(--t2);
+            line-height: 1.65;
+            margin-bottom: 1rem;
+            font-weight: 400
+        }
+
+        .nf {
+            display: flex;
+            gap: 8px
+        }
+
+        .nf input {
+            flex: 1;
+            padding: 10px 14px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 8px;
+            color: var(--t1);
+            font-size: .8rem;
+            font-family: 'Outfit', sans-serif;
+            outline: none
+        }
+
+        .nf input:focus {
+            border-color: var(--v)
+        }
+
+        .nf button {
+            padding: 10px 16px;
+            background: var(--gb);
+            color: #fff;
+            border-radius: 8px;
+            font-size: .78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--t);
+            white-space: nowrap
+        }
+
+        .nf button:hover {
+            opacity: .9;
+            transform: translateY(-1px)
+        }
+
+        .fbt {
+            padding-top: 2rem;
+            border-top: 1px solid var(--br);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem
+        }
+
+        .fbt p {
+            font-size: .75rem;
+            color: var(--t3);
+            font-weight: 400
+        }
+
+        .fbtl {
+            display: flex;
+            gap: 1.5rem
+        }
+
+        .fbtl a {
+            font-size: .75rem;
+            color: var(--t3);
+            transition: color .3s
+        }
+
+        .fbtl a:hover {
+            color: var(--v)
+        }
+
+        /* REVEAL */
+        .rv {
+            opacity: 0;
+            transform: translateY(38px);
+            transition: opacity .85s var(--ease), transform .85s var(--ease)
+        }
+
+        .rv.in {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        .rl {
+            opacity: 0;
+            transform: translateX(-38px);
+            transition: opacity .85s var(--ease), transform .85s var(--ease)
+        }
+
+        .rl.in {
+            opacity: 1;
+            transform: translateX(0)
+        }
+
+        .rr {
+            opacity: 0;
+            transform: translateX(38px);
+            transition: opacity .85s var(--ease), transform .85s var(--ease)
+        }
+
+        .rr.in {
+            opacity: 1;
+            transform: translateX(0)
+        }
+
+        .d1 {
+            transition-delay: .1s
+        }
+
+        .d2 {
+            transition-delay: .2s
+        }
+
+        .d3 {
+            transition-delay: .3s
+        }
+
+        .d4 {
+            transition-delay: .4s
+        }
+
+        /* ===== CHATBOT ===== */
+        .cb-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1500;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: var(--gb);
+            color: #fff;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(138, 92, 255, .45);
+            cursor: pointer;
+            transition: var(--t);
+            border: 2px solid rgba(255, 255, 255, .2);
+        }
+
+        .cb-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(138, 92, 255, .6)
+        }
+
+        .cb-btn .pulse {
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid rgba(138, 92, 255, .4);
+            animation: cbpulse 2s ease infinite;
+        }
+
+        @keyframes cbpulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: .6
+            }
+
+            50% {
+                transform: scale(1.15);
+                opacity: 0
+            }
+        }
+
+        .cb-badge {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #EF4444;
+            color: #fff;
+            font-size: .6rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--bg0)
+        }
+
+        .cb-panel {
+            position: fixed;
+            bottom: 7rem;
+            right: 2rem;
+            z-index: 1499;
+            width: 370px;
+            max-width: calc(100vw - 2rem);
+            background: var(--bgc);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform: translateY(20px) scale(.95);
+            opacity: 0;
+            pointer-events: none;
+            transition: transform .4s var(--ease), opacity .3s ease;
+            max-height: 500px;
+        }
+
+        .cb-panel.open {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+            pointer-events: all
+        }
+
+        .cb-head {
+            padding: 1rem 1.2rem;
+            background: var(--gb);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .cb-head-av {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0
+        }
+
+        .cb-head-txt strong {
+            display: block;
+            color: #fff;
+            font-weight: 700;
+            font-size: .9rem
+        }
+
+        .cb-head-txt span {
+            font-size: .72rem;
+            color: rgba(255, 255, 255, .7)
+        }
+
+        .cb-online {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4ade80;
+            margin-left: auto;
+            flex-shrink: 0;
+            box-shadow: 0 0 6px #4ade80
+        }
+
+        .cb-close {
+            margin-left: 4px;
+            background: rgba(255, 255, 255, .2);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #fff;
+            font-size: .9rem;
+            transition: background .2s;
+            flex-shrink: 0
+        }
+
+        .cb-close:hover {
+            background: rgba(255, 255, 255, .35)
+        }
+
+        .cb-msgs {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: .8rem;
+            max-height: 300px
+        }
+
+        .cb-msgs::-webkit-scrollbar {
+            width: 3px
+        }
+
+        .cb-msgs::-webkit-scrollbar-thumb {
+            background: var(--v);
+            border-radius: 3px
+        }
+
+        .cb-msg {
+            display: flex;
+            gap: 8px;
+            align-items: flex-end
+        }
+
+        .cb-msg.bot .cb-bubble {
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 16px 16px 16px 4px;
+            color: var(--t1)
+        }
+
+        .cb-msg.usr {
+            flex-direction: row-reverse
+        }
+
+        .cb-msg.usr .cb-bubble {
+            background: var(--gb);
+            border-radius: 16px 16px 4px 16px;
+            color: #fff
+        }
+
+        .cb-bubble {
+            padding: .65rem 1rem;
+            font-size: .82rem;
+            line-height: 1.55;
+            max-width: 260px;
+            word-break: break-word
+        }
+
+        .cb-av2 {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--vdim);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .7rem;
+            flex-shrink: 0
+        }
+
+        .cb-typing {
+            display: none;
+            gap: 8px;
+            align-items: flex-end
+        }
+
+        .cb-typing.show {
+            display: flex
+        }
+
+        .cb-dots {
+            display: flex;
+            gap: 3px;
+            padding: .65rem 1rem;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 16px 16px 16px 4px
+        }
+
+        .cb-dots span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--t3);
+            animation: dotsA 1s ease infinite
+        }
+
+        .cb-dots span:nth-child(2) {
+            animation-delay: .2s
+        }
+
+        .cb-dots span:nth-child(3) {
+            animation-delay: .4s
+        }
+
+        @keyframes dotsA {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-4px)
+            }
+        }
+
+        .cb-chips {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            padding: .6rem 1rem;
+            border-top: 1px solid var(--br)
+        }
+
+        .cb-chip {
+            padding: 5px 12px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 100px;
+            font-size: .72rem;
+            font-weight: 600;
+            color: var(--v);
+            cursor: pointer;
+            transition: var(--t);
+            white-space: nowrap
+        }
+
+        .cb-chip:hover {
+            background: var(--vdim);
+            border-color: var(--v)
+        }
+
+        .cb-inp {
+            display: flex;
+            gap: 8px;
+            padding: .8rem 1rem;
+            border-top: 1px solid var(--br)
+        }
+
+        .cb-inp input {
+            flex: 1;
+            padding: 9px 14px;
+            background: var(--bgl);
+            border: 1px solid var(--br);
+            border-radius: 20px;
+            color: var(--t1);
+            font-size: .83rem;
+            font-family: 'Outfit', sans-serif;
+            outline: none;
+            transition: border-color .3s
+        }
+
+        .cb-inp input:focus {
+            border-color: var(--v)
+        }
+
+        .cb-inp input::placeholder {
+            color: var(--t3)
+        }
+
+        .cb-send {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--gb);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--t);
+            font-size: 1rem;
+            flex-shrink: 0
+        }
+
+        .cb-send:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 16px rgba(138, 92, 255, .4)
+        }
+
+        /* TOAST */
+        .toast {
+            position: fixed;
+            top: 90px;
+            right: 2rem;
+            z-index: 2000;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: .85rem;
+            font-weight: 500;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transform: translateX(120%);
+            transition: transform .4s var(--ease);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+            max-width: 320px
+        }
+
+        .toast.show {
+            transform: translateX(0)
+        }
+
+        .toast.success {
+            background: linear-gradient(135deg, #059669, #10b981)
+        }
+
+        .toast.error {
+            background: linear-gradient(135deg, #dc2626, #ef4444)
+        }
+
+        .toast.info {
+            background: var(--gb)
+        }
+
+        /* KEYFRAMES */
+        @keyframes hIn {
+            from {
+                opacity: 0;
+                transform: translateY(28px);
+                filter: blur(12px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+                filter: blur(0)
+            }
+        }
+
+        @keyframes fU {
+            from {
+                opacity: 0;
+                transform: translateY(18px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fIn {
+            to {
+                opacity: .5
+            }
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:1024px) {
+
+            .abg,
+            .ctg {
+                grid-template-columns: 1fr;
+                gap: 3rem
+            }
+
+            .whg {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .svg {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .indg {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .ftg {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .ss {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .ind-panel-inner {
+                grid-template-columns: 1fr
+            }
+
+            .ind-vis {
+                height: 160px
+            }
+        }
+
+        @media(max-width:768px) {
+
+            .nls,
+            .bcta {
+                display: none
+            }
+
+            .hbg {
+                display: flex
+            }
+
+            .hero {
+                padding: 100px 1.5rem 60px
+            }
+
+            .hsts {
+                gap: 1.5rem
+            }
+
+            .acf {
+                display: none
+            }
+
+            .whg,
+            .svg {
+                grid-template-columns: 1fr
+            }
+
+            .indg {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .ptg,
+            .tsg {
+                grid-template-columns: 1fr
+            }
+
+            .fr {
+                grid-template-columns: 1fr
+            }
+
+            .ftg {
+                grid-template-columns: 1fr;
+                gap: 2rem
+            }
+
+            .svh {
+                flex-direction: column;
+                align-items: flex-start
+            }
+
+            .ss {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .cb-panel {
+                width: calc(100vw - 2rem);
+                right: 1rem;
+                bottom: 6rem
+            }
+        }
+
+        @media(max-width:480px) {
+            .indg {
+                grid-template-columns: 1fr
+            }
+
+            .hstn {
+                font-size: 1.7rem
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="pc"></canvas>
+    <div id="sp"></div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="#" class="logo">
+            <img class="limg"
+                src="data:image/jpeg;base64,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"
+                alt="NPNG Tech Works Logo" />
+            <span class="lw">NPNG <span>Tech Works</span></span>
+        </a>
+        <ul class="nls">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nr">
+            <button class="tgl" id="tglBtn" aria-label="Toggle theme">
+                <div class="tglk" id="tglK"><span id="tglI">🌙</span></div>
+            </button>
+            <a href="#contact" class="bcta">Get Started</a>
+            <div class="hbg" id="hbgBtn"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mmenu" id="mm">
+        <a href="#about" onclick="cmm()">About</a>
+        <a href="#services" onclick="cmm()">Services</a>
+        <a href="#industries" onclick="cmm()">Industries</a>
+        <a href="#portfolio" onclick="cmm()">Projects</a>
+        <a href="#testimonials" onclick="cmm()">Testimonials</a>
+        <a href="#contact" onclick="cmm()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hbgg"></div>
+        <div class="hgr"></div>
+        <div class="hcon">
+            <h1 class="ht">
+                <span class="ln">Transform Your</span>
+                <span class="ln gt">Business with</span>
+                <span class="ln">Intelligent <span class="gw">Zoho</span></span>
+                <span class="ln">Solutions</span>
+            </h1>
+            <p class="hsb">NPNG Tech Works delivers world-class Zoho customization, automation &amp; digital
+                transformation. We don't just implement software — we architect the future of your business.</p>
+            <div class="hact">
+                <a href="#contact" class="bp">Start Your Journey →</a>
+                <a href="#services" class="bg2">Explore Services</a>
+            </div>
+            <div class="hsts">
+                <div>
+                    <div class="hstn counter" data-target="150">0</div>
+                    <div class="hstl">Projects Delivered</div>
+                </div>
+                <div>
+                    <div class="hstn counter" data-target="98">0</div>
+                    <div class="hstl">Client Satisfaction %</div>
+                </div>
+                <div>
+                    <div class="hstn counter" data-target="9">0</div>
+                    <div class="hstl">Zoho Products</div>
+                </div>
+                <div>
+                    <div class="hstn counter" data-target="5">0</div>
+                    <div class="hstl">Years Experience</div>
+                </div>
+            </div>
+        </div>
+        <div class="hscr"><span>Scroll</span>
+            <div class="sl"></div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="mqs">
+        <div class="mql">Powering Businesses Across Industries</div>
+        <div class="mqt">
+            <div class="mqi">
+                <div class="mqitem">⚡ Zoho Creator</div>
+                <div class="mqitem">📊 Zoho Books</div>
+                <div class="mqitem">🤝 Zoho CRM</div>
+                <div class="mqitem">👥 Zoho People</div>
+                <div class="mqitem">📦 Zoho Inventory</div>
+                <div class="mqitem">💬 Zoho Cliq</div>
+                <div class="mqitem">🎫 Zoho Desk</div>
+                <div class="mqitem">💰 Zoho Payroll</div>
+                <div class="mqitem">📋 Zoho Projects</div>
+                <div class="mqitem">🏢 Automation</div>
+                <div class="mqitem">🚀 Digital Transform</div>
+                <div class="mqitem">⚡ Zoho Creator</div>
+                <div class="mqitem">📊 Zoho Books</div>
+                <div class="mqitem">🤝 Zoho CRM</div>
+                <div class="mqitem">👥 Zoho People</div>
+                <div class="mqitem">📦 Zoho Inventory</div>
+                <div class="mqitem">💬 Zoho Cliq</div>
+                <div class="mqitem">🎫 Zoho Desk</div>
+                <div class="mqitem">💰 Zoho Payroll</div>
+                <div class="mqitem">📋 Zoho Projects</div>
+                <div class="mqitem">🏢 Automation</div>
+                <div class="mqitem">🚀 Digital Transform</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="abs" id="about">
+        <div class="si">
+            <div class="abg">
+                <div class="avis rv rl">
+                    <div class="aorb"></div>
+                    <div class="acm">
+                        <div
+                            style="font-size:.68rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--v);font-weight:600;margin-bottom:1rem;">
+                            Our Approach</div>
+                        <h3>We Don't Just Implement.<br>We <em>Architect.</em></h3>
+                        <p style="margin-top:.8rem;">Every business is unique. Our deep Zoho expertise combined with
+                            agile delivery means your solution is purpose-built, not off-the-shelf.</p>
+                        <div class="mrow">
+                            <div class="mbox">
+                                <div class="mnum counter" data-target="150">0</div>
+                                <div class="mlbl">Projects Done</div>
+                            </div>
+                            <div class="mbox">
+                                <div class="mnum counter" data-target="50">0</div>
+                                <div class="mlbl">Happy Clients</div>
+                            </div>
+                            <div class="mbox">
+                                <div class="mnum counter" data-target="5">0</div>
+                                <div class="mlbl">Years Strong</div>
+                            </div>
+                            <div class="mbox">
+                                <div class="mnum counter" data-target="9">0</div>
+                                <div class="mlbl">Zoho Products</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="acf acf1">
+                        <div class="fic fi1">🏆</div>
+                        <div class="ftxt"><strong>Certified Partner</strong><span>Zoho Corp India</span></div>
+                    </div>
+                    <div class="acf acf2">
+                        <div class="fic fi2">⚡</div>
+                        <div class="ftxt"><strong>Avg. Delivery</strong><span>3x Faster</span></div>
+                    </div>
+                </div>
+                <div class="abtxt rv rr">
+                    <div class="stag">Our Story</div>
+                    <h2 class="stit">India's Premier <span class="g">Zoho Excellence</span> Partner</h2>
+                    <p class="ssub" style="margin-bottom:1.5rem;">Based in India, NPNG Tech Works was born from a
+                        singular vision: to make world-class enterprise technology accessible to businesses of every
+                        size. We specialize exclusively in the Zoho ecosystem, giving us unmatched depth.</p>
+                    <p style="font-size:.875rem;color:var(--t2);line-height:1.8;margin-bottom:2rem;font-weight:400;">
+                        From growing startups to established enterprises, we've helped 50+ businesses across India and
+                        globally transform their operations through intelligent automation, custom Zoho applications,
+                        and end-to-end digital transformation strategies.</p>
+                    <ul class="flist">
+                        <li class="fli">
+                            <div class="fck">✓</div>
+                            <div><strong>Bespoke Zoho Application Development</strong> — Custom-built to fit your exact
+                                business workflows.</div>
+                        </li>
+                        <li class="fli">
+                            <div class="fck">✓</div>
+                            <div><strong>End-to-End Automation Engineering</strong> — Eliminate repetitive tasks and
+                                unlock your team's full potential.</div>
+                        </li>
+                        <li class="fli">
+                            <div class="fck">✓</div>
+                            <div><strong>Dedicated Support &amp; Ongoing Optimization</strong> — We're a long-term
+                                partner, not a one-time vendor.</div>
+                        </li>
+                        <li class="fli">
+                            <div class="fck">✓</div>
+                            <div><strong>Measurable ROI-Driven Outcomes</strong> — Every project anchored to real
+                                business metrics and growth goals.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="whs" id="why">
+        <div class="si">
+            <div class="whd rv">
+                <div class="stag">Why NPNG Tech Works</div>
+                <h2 class="stit">The Unfair Advantage for Your <span class="g">Digital Growth</span></h2>
+                <p class="ssub">We combine deep Zoho specialization with genuine business acumen to deliver outcomes
+                    that actually matter.</p>
+            </div>
+            <div class="whg">
+                <div class="wc rv d1">
+                    <div class="wic">🎯</div>
+                    <h3>100% Zoho Focused</h3>
+                    <p>Singular focus means deeper expertise. Our team eats, breathes, and sleeps Zoho — delivering
+                        faster, better solutions every time.</p>
+                </div>
+                <div class="wc rv d2">
+                    <div class="wic">⚙️</div>
+                    <h3>Automation-First Mindset</h3>
+                    <p>Every engagement surfaces automation opportunities. Intelligent workflows handle the heavy
+                        lifting so your team can focus on what matters.</p>
+                </div>
+                <div class="wc rv d3">
+                    <div class="wic">🧩</div>
+                    <h3>Truly Custom Solutions</h3>
+                    <p>No templates. Every solution is architected from scratch to mirror your unique business logic,
+                        team structure, and growth ambitions.</p>
+                </div>
+                <div class="wc rv d1">
+                    <div class="wic">📈</div>
+                    <h3>ROI-Driven Delivery</h3>
+                    <p>Success defined in your terms — reduced costs, faster conversions, streamlined payroll. Every
+                        sprint moves the needle.</p>
+                </div>
+                <div class="wc rv d2">
+                    <div class="wic">🛡️</div>
+                    <h3>Long-Term Partnership</h3>
+                    <p>Beyond go-live: dedicated support, proactive optimization, and regular reviews ensure your
+                        ecosystem evolves with your business.</p>
+                </div>
+                <div class="wc rv d3">
+                    <div class="wic">🌐</div>
+                    <h3>India Price, Global Quality</h3>
+                    <p>World-class delivery from India's tech hub. Enterprise-grade solutions at a fraction of
+                        international costs — zero compromise.</p>
+                </div>
+            </div>
+            <div class="ss rv" style="margin-top:4rem">
+                <div class="sb">
+                    <div class="sbn counter" data-target="150">0</div>
+                    <div class="sbl">Projects Delivered</div>
+                </div>
+                <div class="sb">
+                    <div class="sbn counter" data-target="50">0</div>
+                    <div class="sbl">Business Clients</div>
+                </div>
+                <div class="sb">
+                    <div class="sbn counter" data-target="98">0</div>
+                    <div class="sbl">Satisfaction Rate %</div>
+                </div>
+                <div class="sb">
+                    <div class="sbn counter" data-target="40">0</div>
+                    <div class="sbl">Avg. Efficiency Gain %</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="svs" id="services">
+        <div class="si">
+            <div class="svh">
+                <div>
+                    <div class="stag rv">Our Zoho Services</div>
+                    <h2 class="stit rv">The Complete Zoho <span class="g">Ecosystem</span></h2>
+                </div>
+                <p class="ssub rv" style="max-width:320px;">Covering every corner of your business with purpose-built
+                    solutions.</p>
+            </div>
+            <div class="svg">
+                <div class="svc rv d1">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#1a0a3d,#3d1fa8,#6b35e8)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <rect x="8" y="8" width="26" height="26" rx="6" fill="rgba(255,255,255,0.15)"
+                                    stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+                                <rect x="38" y="8" width="26" height="26" rx="6" fill="rgba(255,255,255,0.08)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+                                <rect x="8" y="38" width="26" height="26" rx="6" fill="rgba(255,255,255,0.08)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+                                <rect x="38" y="38" width="26" height="26" rx="6" fill="rgba(255,255,255,0.15)"
+                                    stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+                                <path d="M20 21L26 21M20 25L24 25" stroke="white" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <circle cx="51" cy="21" r="5" fill="rgba(255,255,255,0.5)" />
+                                <path d="M46 46L56 56M56 46L46 56" stroke="white" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg></div>
+                        <div class="svvlbl">Custom Apps</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Creator</div>
+                        <div class="svdc">Build powerful custom low-code applications tailored to your exact business
+                            processes. From field service apps to internal portals — Creator makes it real.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d2">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#0d1a3d,#1a3580,#2550c8)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <circle cx="36" cy="20" r="10" fill="rgba(255,255,255,0.2)"
+                                    stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+                                <circle cx="14" cy="48" r="8" fill="rgba(255,255,255,0.12)"
+                                    stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+                                <circle cx="58" cy="48" r="8" fill="rgba(255,255,255,0.12)"
+                                    stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+                                <path d="M26 28 Q14 34 14 40" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"
+                                    fill="none" />
+                                <path d="M46 28 Q58 34 58 40" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"
+                                    fill="none" />
+                                <circle cx="36" cy="20" r="4" fill="white" />
+                            </svg></div>
+                        <div class="svvlbl">Sales & Marketing</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho CRM</div>
+                        <div class="svdc">Transform your sales pipeline with intelligent lead management, automated
+                            follow-ups, and deep customer insights that drive conversions and revenue growth.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d3">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#1a1000,#5c3800,#a86800)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <rect x="12" y="12" width="48" height="48" rx="8" fill="rgba(255,255,255,0.08)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+                                <path d="M22 28H50M22 36H42M22 44H38" stroke="rgba(255,255,255,0.5)" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <circle cx="52" cy="42" r="10" fill="rgba(232,196,106,0.15)"
+                                    stroke="rgba(232,196,106,0.4)" stroke-width="1.5" />
+                                <path d="M46 38 L52 44 L62 32" stroke="#E8C46A" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg></div>
+                        <div class="svvlbl">Finance & Accounting</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Books</div>
+                        <div class="svdc">End-to-end accounting automation with GST compliance, real-time financial
+                            reporting, automated reconciliation, and seamless banking integrations for India.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d1">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#0a1f0a,#1a5c1a,#28a028)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <circle cx="36" cy="22" r="9" fill="rgba(255,255,255,0.2)"
+                                    stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+                                <path d="M18 55 C18 42 54 42 54 55" stroke="rgba(255,255,255,0.35)" stroke-width="2"
+                                    fill="rgba(255,255,255,0.08)" />
+                                <circle cx="18" cy="30" r="6" fill="rgba(255,255,255,0.12)"
+                                    stroke="rgba(255,255,255,0.25)" stroke-width="1.2" />
+                                <circle cx="54" cy="30" r="6" fill="rgba(255,255,255,0.12)"
+                                    stroke="rgba(255,255,255,0.25)" stroke-width="1.2" />
+                                <circle cx="36" cy="22" r="4" fill="white" />
+                            </svg></div>
+                        <div class="svvlbl">Human Resources</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho People</div>
+                        <div class="svdc">Comprehensive HR management from onboarding to offboarding. Automate leave,
+                            performance appraisals, attendance tracking, and employee self-service portals.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d2">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#1a0a2e,#4a1a80,#7a2ecc)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <rect x="10" y="22" width="52" height="8" rx="4" fill="rgba(255,255,255,0.35)" />
+                                <rect x="10" y="22" width="52" height="8" rx="4" fill="none"
+                                    stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                                <rect x="10" y="34" width="52" height="8" rx="4" fill="rgba(255,255,255,0.1)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                                <rect x="10" y="34" width="22" height="8" rx="4" fill="rgba(255,255,255,0.25)" />
+                                <rect x="10" y="46" width="52" height="8" rx="4" fill="rgba(255,255,255,0.08)"
+                                    stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                                <rect x="10" y="46" width="44" height="8" rx="4" fill="rgba(255,255,255,0.2)" />
+                            </svg></div>
+                        <div class="svvlbl">Project Management</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Projects</div>
+                        <div class="svdc">Deliver projects on time, every time. Gantt charts, milestone tracking,
+                            resource allocation, and Agile/Scrum boards keep your teams aligned and productive.</div>
+                        <span class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d3">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#1a0808,#6b1515,#c02020)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <circle cx="36" cy="36" r="24" fill="rgba(255,255,255,0.08)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+                                <path d="M36 20 L36 24M36 48 L36 52" stroke="rgba(255,255,255,0.5)" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <path d="M28 28 C28 24 44 24 44 30 C44 36 28 34 28 40 C28 46 44 46 44 42" stroke="white"
+                                    stroke-width="2.5" stroke-linecap="round" fill="none" />
+                            </svg></div>
+                        <div class="svvlbl">Payroll & Compliance</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Payroll</div>
+                        <div class="svdc">India-ready payroll with automatic TDS calculations, PF/ESI compliance,
+                            payslip generation, and direct bank transfer integrations for error-free pay runs.</div>
+                        <span class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d1">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#001a1a,#005c5c,#009999)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <rect x="10" y="16" width="38" height="28" rx="8" fill="rgba(255,255,255,0.15)"
+                                    stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+                                <path d="M18 26H40M18 32H34" stroke="rgba(255,255,255,0.6)" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <path d="M24 44 L20 54 L32 48" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"
+                                    fill="rgba(255,255,255,0.1)" />
+                                <rect x="34" y="34" width="28" height="22" rx="6" fill="rgba(255,255,255,0.1)"
+                                    stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                                <path d="M40 42H56M40 47H52" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"
+                                    stroke-linecap="round" />
+                            </svg></div>
+                        <div class="svvlbl">Team Communication</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Cliq</div>
+                        <div class="svdc">Supercharge team communication with custom Cliq bots, automated notifications,
+                            and seamless integrations that keep your entire organization in sync.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d2">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#0a0a1a,#1a2a5c,#2040a8)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <rect x="12" y="28" width="20" height="20" rx="4" fill="rgba(255,255,255,0.15)"
+                                    stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+                                <rect x="26" y="20" width="20" height="20" rx="4" fill="rgba(255,255,255,0.1)"
+                                    stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+                                <rect x="40" y="28" width="20" height="20" rx="4" fill="rgba(255,255,255,0.15)"
+                                    stroke="rgba(255,255,255,0.35)" stroke-width="1.5" />
+                                <path d="M22 52 L22 56M50 52 L50 56M14 52 L58 52" stroke="rgba(255,255,255,0.4)"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg></div>
+                        <div class="svvlbl">Inventory & Supply Chain</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Inventory</div>
+                        <div class="svdc">Master your supply chain with real-time stock tracking, multi-warehouse
+                            management, automated reorder points, and seamless e-commerce integrations.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+                <div class="svc rv d3">
+                    <div class="svvis">
+                        <div class="svvb" style="background:linear-gradient(135deg,#1a0f00,#5c3800,#b06000)"></div>
+                        <div class="svvp"></div>
+                        <div class="svvi"><svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                                <circle cx="36" cy="30" r="16" fill="rgba(255,255,255,0.12)"
+                                    stroke="rgba(255,255,255,0.3)" stroke-width="1.5" />
+                                <path
+                                    d="M30 28 L30 32 L36 36 L42 32 L42 28 C42 24.7 39.3 22 36 22 C32.7 22 30 24.7 30 28Z"
+                                    fill="rgba(255,255,255,0.4)" />
+                                <path d="M28 38 C24 40 20 44 20 50 L52 50 C52 44 48 40 44 38"
+                                    stroke="rgba(255,255,255,0.3)" stroke-width="1.5" fill="rgba(255,255,255,0.06)" />
+                                <path d="M52 22 L64 14 M52 26 L66 26 M52 30 L64 38" stroke="rgba(255,196,106,0.6)"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg></div>
+                        <div class="svvlbl">Customer Support</div>
+                    </div>
+                    <div class="svbd">
+                        <div class="svnm">Zoho Desk</div>
+                        <div class="svdc">Deliver exceptional support with AI-powered ticket routing, SLA management,
+                            omnichannel support, and a self-service knowledge base that delights customers.</div><span
+                            class="svlk">Learn More</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES (INTERACTIVE) -->
+    <section class="inds" id="industries">
+        <div class="si">
+            <div class="indh">
+                <div class="stag rv">Industries We Serve</div>
+                <h2 class="stit rv">Expertise Across Every <span class="g">Sector</span></h2>
+                <p class="ssub rv" style="margin:0 auto;">Click any industry to explore how we transform that sector
+                    with Zoho solutions.</p>
+            </div>
+            <div class="indg" id="indGrid">
+                <div class="indc rv d1" data-ind="manufacturing" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🏭</span>
+                    <div class="indnm">Manufacturing</div>
+                    <div class="inddsc">Production workflows, inventory, quality control &amp; supply chain</div>
+                </div>
+                <div class="indc rv d2" data-ind="healthcare" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🏥</span>
+                    <div class="indnm">Healthcare</div>
+                    <div class="inddsc">Patient management, billing, compliance &amp; scheduling</div>
+                </div>
+                <div class="indc rv d3" data-ind="retail" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🛒</span>
+                    <div class="indnm">Retail &amp; E-Commerce</div>
+                    <div class="inddsc">Inventory, orders, POS &amp; loyalty programs</div>
+                </div>
+                <div class="indc rv d4" data-ind="realestate" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🏗️</span>
+                    <div class="indnm">Real Estate</div>
+                    <div class="inddsc">Property management, leads &amp; client portals</div>
+                </div>
+                <div class="indc rv d1" data-ind="education" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🎓</span>
+                    <div class="indnm">Education</div>
+                    <div class="inddsc">Student management, fees, attendance &amp; ERP</div>
+                </div>
+                <div class="indc rv d2" data-ind="professional" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">💼</span>
+                    <div class="indnm">Professional Services</div>
+                    <div class="inddsc">Project billing, resource planning &amp; automation</div>
+                </div>
+                <div class="indc rv d3" data-ind="finance" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🏦</span>
+                    <div class="indnm">Finance &amp; Banking</div>
+                    <div class="inddsc">Loan processing, compliance &amp; onboarding</div>
+                </div>
+                <div class="indc rv d4" data-ind="logistics" onclick="openInd(this)">
+                    <div class="indc-arr"></div>
+                    <span class="indico">🚚</span>
+                    <div class="indnm">Logistics &amp; Transport</div>
+                    <div class="inddsc">Fleet management, tracking &amp; route optimization</div>
+                </div>
+            </div>
+            <!-- Detail Panel -->
+            <div class="ind-panel" id="indPanel">
+                <div class="ind-panel-inner" id="indPanelInner">
+                    <button class="ind-close" onclick="closeInd()">✕</button>
+                    <div class="ind-vis" id="indVis">
+                        <div class="ind-vis-bg" id="indVisBg"></div>
+                        <div class="ind-vis-pat"></div>
+                        <div class="ind-vis-ico" id="indVisIco"></div>
+                    </div>
+                    <div class="ind-content" id="indContent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="pts" id="portfolio">
+        <div class="si">
+            <div class="pth">
+                <div class="stag rv">Our Projects</div>
+                <h2 class="stit rv">Where Innovation Meets <span class="g">Execution</span></h2>
+                <p class="ssub rv" style="margin:0 auto;">Real businesses, real results. Every project a testament to
+                    transformational outcomes.</p>
+            </div>
+            <div class="ptg">
+                <div class="pc2 rv d1">
+                    <div class="pv2"
+                        style="background:linear-gradient(135deg,rgba(138,92,255,.18),rgba(91,47,217,.18))">🏭</div>
+                    <div class="pbd">
+                        <div class="ptgs"><span class="ptag2">Zoho Creator</span><span class="ptag2">Zoho
+                                Books</span><span class="ptag2">Zoho Inventory</span></div>
+                        <div class="ptit2">Smart Manufacturing ERP</div>
+                        <div class="pdsc">Custom manufacturing workflow on Zoho Creator with real-time production
+                            tracking, quality control modules, and full Books integration. Reduced downtime by 35%.
+                        </div>
+                    </div>
+                </div>
+                <div class="pc2 rv d2">
+                    <div class="pv2"
+                        style="background:linear-gradient(135deg,rgba(232,196,106,.15),rgba(138,92,255,.15))">🏥</div>
+                    <div class="pbd">
+                        <div class="ptgs"><span class="ptag2">Zoho CRM</span><span class="ptag2">Zoho
+                                Creator</span><span class="ptag2">Zoho People</span></div>
+                        <div class="ptit2">Healthcare Patient Management</div>
+                        <div class="pdsc">End-to-end patient journey automation from appointment to billing. Improved
+                            patient satisfaction scores by 60%.</div>
+                    </div>
+                </div>
+                <div class="pc2 rv d3">
+                    <div class="pv2"
+                        style="background:linear-gradient(135deg,rgba(138,92,255,.12),rgba(232,196,106,.12))">🛒</div>
+                    <div class="pbd">
+                        <div class="ptgs"><span class="ptag2">Zoho Inventory</span><span class="ptag2">Zoho
+                                Books</span><span class="ptag2">Zoho CRM</span></div>
+                        <div class="ptit2">Retail Chain Automation</div>
+                        <div class="pdsc">Operations transformation for a 15-outlet chain — unified inventory, automated
+                            reordering, loyalty program, and real-time dashboards.</div>
+                    </div>
+                </div>
+                <div class="pc2 rv d4">
+                    <div class="pv2"
+                        style="background:linear-gradient(135deg,rgba(91,47,217,.18),rgba(138,92,255,.18))">🏗️</div>
+                    <div class="pbd">
+                        <div class="ptgs"><span class="ptag2">Zoho Creator</span><span class="ptag2">Zoho
+                                CRM</span><span class="ptag2">Zoho Books</span></div>
+                        <div class="ptit2">Real Estate Management Platform</div>
+                        <div class="pdsc">Comprehensive property ecosystem with lead pipeline, automated documentation,
+                            client portals, and commission management.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="tss" id="testimonials">
+        <div class="si">
+            <div class="tsh">
+                <div class="stag rv">Testimonials</div>
+                <h2 class="stit rv">Trusted by <span class="g">Ambitious</span> Businesses</h2>
+                <p class="ssub rv" style="margin:0 auto;">Hear from the businesses whose operations we've transformed.
+                </p>
+            </div>
+            <div class="tsg">
+                <div class="tc rv d1">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">NPNG Tech Works completely transformed how we manage our manufacturing floor. The
+                        custom Zoho Creator app is now the backbone of our operations. Delivery was faster than
+                        promised.</p>
+                    <div class="tau">
+                        <div class="tav" style="background:var(--gb)">RK</div>
+                        <div>
+                            <div class="tnm">Rajesh Kumar</div>
+                            <div class="trl">MD, Precision Industries Pvt. Ltd.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc rv d2">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">We've worked with multiple Zoho partners before, but NPNG is in a different league.
+                        They understood our HR challenges deeply and delivered a Zoho People implementation our team
+                        loves.</p>
+                    <div class="tau">
+                        <div class="tav" style="background:var(--gw)">SP</div>
+                        <div>
+                            <div class="tnm">Sunita Patel</div>
+                            <div class="trl">HR Director, TechVenture Solutions</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc rv d3">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">Zoho Books implementation saved us 20+ hours a month on reconciliation. GST
+                        automation is flawless. Highly recommend for any business serious about financial automation.
+                    </p>
+                    <div class="tau">
+                        <div class="tav" style="background:var(--gv)">AM</div>
+                        <div>
+                            <div class="tnm">Arun Mehta</div>
+                            <div class="trl">CFO, Horizon Retail Chain</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc rv d1">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">From scoping to go-live in 6 weeks. Our Zoho CRM is now a sales powerhouse. Lead
+                        response time dropped from 3 days to 4 hours. The ROI was immediate and undeniable.</p>
+                    <div class="tau">
+                        <div class="tav" style="background:linear-gradient(135deg,#8A5CFF,#E8C46A)">VN</div>
+                        <div>
+                            <div class="tnm">Vijay Nair</div>
+                            <div class="trl">Sales Head, PropertyMax India</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc rv d2">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">Zoho Desk implementation was seamless. Our support team went from chaos to clarity.
+                        NPNG's deep understanding of our business context made every configuration decision perfect.</p>
+                    <div class="tau">
+                        <div class="tav" style="background:var(--gb)">PJ</div>
+                        <div>
+                            <div class="tnm">Priya Joshi</div>
+                            <div class="trl">CX Manager, CloudFirst Technologies</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tc rv d3">
+                    <div class="tqt">"</div>
+                    <div class="tstr">★★★★★</div>
+                    <p class="ttxt">NPNG built a custom inventory app on Zoho Creator replacing three disconnected
+                        systems. Stock accuracy went from 82% to 99.3%. Genuinely life-changing for our operations.</p>
+                    <div class="tau">
+                        <div class="tav" style="background:var(--gw)">KS</div>
+                        <div>
+                            <div class="tnm">Karan Shah</div>
+                            <div class="trl">Operations Director, Nexus Distribution</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT (ENHANCED) -->
+    <section class="cts" id="contact">
+        <div class="si">
+            <div class="ctg">
+                <div class="cti">
+                    <div class="stag rv">Get In Touch</div>
+                    <h2 class="stit rv">Let's Build Something <span class="g">Extraordinary</span></h2>
+                    <p class="ssub rv" style="max-width:none;margin-bottom:2.5rem;">Ready to transform your business?
+                        Tell us about your challenges — our Zoho experts will craft a solution that delivers real,
+                        measurable impact.</p>
+                    <div class="cdets rv">
+                        <div class="cdet">
+                            <div class="cdico">📍</div>
+                            <div>
+                                <div class="cdlbl">Our Office</div>
+                                <div class="cdval">Chennai, Tamil Nadu, India</div>
+                            </div>
+                        </div>
+                        <div class="cdet">
+                            <div class="cdico">📧</div>
+                            <div>
+                                <div class="cdlbl">Email Us</div>
+                                <div class="cdval">hello@npngtechworks.com</div>
+                            </div>
+                        </div>
+                        <div class="cdet">
+                            <div class="cdico">📞</div>
+                            <div>
+                                <div class="cdlbl">Call Us</div>
+                                <div class="cdval">+91 9025481616</div>
+                            </div>
+                        </div>
+                        <div class="cdet">
+                            <div class="cdico">⏰</div>
+                            <div>
+                                <div class="cdlbl">Working Hours</div>
+                                <div class="cdval">Mon–Sat, 9:00 AM – 7:00 PM IST</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="csoc rv">
+                        <div class="sbtn" title="LinkedIn">in</div>
+                        <div class="sbtn" title="Twitter">𝕏</div>
+                        <div class="sbtn" title="WhatsApp">💬</div>
+                        <div class="sbtn" title="Email">✉</div>
+                    </div>
+                </div>
+                <div class="cfw rv rr">
+                    <h3>Send Us a Message</h3>
+                    <p class="req-hint">Please provide at least <span>Email Address</span> or <span>Mobile Number</span>
+                        to submit.</p>
+                    <div class="fr">
+                        <div class="fg"><label class="fl">First Name</label><input type="text" class="fi" id="cfn"
+                                placeholder="Rajesh" /></div>
+                        <div class="fg"><label class="fl">Last Name</label><input type="text" class="fi" id="cln"
+                                placeholder="Kumar" /></div>
+                    </div>
+                    <div class="fg">
+                        <label class="fl">Business Email</label>
+                        <input type="email" class="fi" id="cemail" placeholder="hello@npngtechworks.com"
+                            oninput="clearErr('cemail')" />
+                        <div class="ferr" id="cemail-err">Please enter a valid email address.</div>
+                    </div>
+                    <div class="fg">
+                        <label class="fl">Mobile Number</label>
+                        <input type="tel" class="fi" id="cphone" placeholder="+91 9025481616"
+                            oninput="clearErr('cphone')" />
+                        <div class="ferr" id="cphone-err">Please enter a valid mobile number.</div>
+                    </div>
+                    <div class="fg"><label class="fl">Company Name</label><input type="text" class="fi" id="cco"
+                            placeholder="Your Company Pvt. Ltd." /></div>
+                    <div class="fg">
+                        <label class="fl">Zoho Service Interested In</label>
+                        <select class="fse fi" id="csvc">
+                            <option value="">Select a service...</option>
+                            <option>Zoho Creator – Custom Application</option>
+                            <option>Zoho CRM – Sales Automation</option>
+                            <option>Zoho Books – Accounting</option>
+                            <option>Zoho People – HR Management</option>
+                            <option>Zoho Projects – Project Management</option>
+                            <option>Zoho Payroll – Payroll Automation</option>
+                            <option>Zoho Cliq – Team Communication</option>
+                            <option>Zoho Inventory – Stock Management</option>
+                            <option>Zoho Desk – Customer Support</option>
+                            <option>Full Zoho Ecosystem Transformation</option>
+                        </select>
+                    </div>
+                    <div class="fg"><label class="fl">Tell Us About Your Challenge</label><textarea class="fta fi"
+                            id="cmsg"
+                            placeholder="Describe your current business challenge or what you're looking to automate / improve..."></textarea>
+                    </div>
+                    <button class="bsub" id="csubmit" onclick="submitForm()">Send Message &amp; Get Free Consultation
+                        →</button>
+                    <p style="font-size:.7rem;color:var(--t3);text-align:center;margin-top:12px;">We typically respond
+                        within 4 business hours. No spam, ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ftr">
+        <div class="si">
+            <div class="ftg">
+                <div class="fbrd">
+                    <a href="#" class="logo"><img class="limg"
+                            src="data:image/jpeg;base64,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"
+                            alt="NPNG Tech Works Logo" /><span class="lw">NPNG <span>Tech Works</span></span></a>
+                    <p>India's premier Zoho customization and automation partner. Transforming businesses through
+                        intelligent, bespoke technology solutions since 2019.</p>
+                    <div style="margin-top:1.2rem;display:flex;gap:8px">
+                        <div class="sbtn" style="font-size:.72rem;font-weight:700">in</div>
+                        <div class="sbtn">𝕏</div>
+                        <div class="sbtn">💬</div>
+                    </div>
+                </div>
+                <div class="fc4">
+                    <h4>Services</h4>
+                    <ul class="fls">
+                        <li><a href="#services">Zoho Creator</a></li>
+                        <li><a href="#services">Zoho CRM</a></li>
+                        <li><a href="#services">Zoho Books</a></li>
+                        <li><a href="#services">Zoho People</a></li>
+                        <li><a href="#services">Zoho Projects</a></li>
+                        <li><a href="#services">Zoho Inventory</a></li>
+                    </ul>
+                </div>
+                <div class="fc4">
+                    <h4>Company</h4>
+                    <ul class="fls">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Case Studies</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#contact">Careers</a></li>
+                        <li><a href="#contact">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="fc4 fnl">
+                    <h4>Stay Updated</h4>
+                    <p>Get Zoho tips, automation insights, and business transformation strategies.</p>
+                    <div class="nf"><input type="email" placeholder="Your email address" /><button>Subscribe</button>
+                    </div>
+                    <div style="margin-top:1.4rem">
+                        <div
+                            style="font-size:.68rem;color:var(--t3);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px;font-weight:500">
+                            Certified Partner</div>
+                        <div
+                            style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:var(--bgl);border:1px solid var(--br);border-radius:8px;font-size:.76rem;font-weight:600;color:var(--v)">
+                            ⭐ Zoho Authorized Partner · India</div>
+                    </div>
+                </div>
+            </div>
+            <div class="fbt">
+                <p>© 2025 NPNG Tech Works. All rights reserved. Made with ❤️ in India.</p>
+                <div class="fbtl"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CHATBOT -->
+    <div class="cb-btn" id="cbBtn" onclick="toggleCb()">
+        <div class="pulse"></div>
+        <div class="cb-badge" id="cbBadge">1</div>
+        💬
+    </div>
+    <div class="cb-panel" id="cbPanel">
+        <div class="cb-head">
+            <div class="cb-head-av">🤖</div>
+            <div class="cb-head-txt"><strong>NPNG Assistant</strong><span>Zoho Expert · Usually replies instantly</span>
+            </div>
+            <div class="cb-online"></div>
+            <div class="cb-close" onclick="toggleCb()">✕</div>
+        </div>
+        <div class="cb-msgs" id="cbMsgs">
+            <div class="cb-msg bot">
+                <div class="cb-av2">🤖</div>
+                <div class="cb-bubble">👋 Hi! I'm NPNG's Zoho assistant. I can help you with our services, pricing info,
+                    and getting started. What would you like to know?</div>
+            </div>
+        </div>
+        <div class="cb-typing" id="cbTyping">
+            <div class="cb-av2">🤖</div>
+            <div class="cb-dots"><span></span><span></span><span></span></div>
+        </div>
+        <div class="cb-chips" id="cbChips">
+            <span class="cb-chip" onclick="sendChip(this)">Our Services</span>
+            <span class="cb-chip" onclick="sendChip(this)">Pricing</span>
+            <span class="cb-chip" onclick="sendChip(this)">Timeline</span>
+            <span class="cb-chip" onclick="sendChip(this)">Get Demo</span>
+        </div>
+        <div class="cb-inp">
+            <input type="text" id="cbInput" placeholder="Type your message..." onkeypress="cbKeyPress(event)" />
+            <div class="cb-send" onclick="sendCbMsg()">➤</div>
+        </div>
+    </div>
+
+    <script>
+        /* ====== PARTICLES ====== */
+        (function () {
+            const cv = document.getElementById('pc'), ctx = cv.getContext('2d');
+            let W, H, pts = []; const N = 55;
+            function resize() { W = cv.width = innerWidth; H = cv.height = innerHeight }
+            function gc() { return document.documentElement.getAttribute('data-theme') === 'light' ? '91,47,217' : '138,92,255' }
+            class P { constructor() { this.reset(true) } reset(i) { this.x = Math.random() * W; this.y = i ? Math.random() * H : H + 10; this.sz = Math.random() * 1.8 + .4; this.vx = (Math.random() - .5) * .4; this.vy = -(Math.random() * .5 + .2); this.op = Math.random() * .5 + .1; this.l = 0; this.ml = Math.random() * 300 + 200 } up() { this.x += this.vx; this.y += this.vy; this.l++; if (this.y < -10 || this.l > this.ml) this.reset(false) } dr() { const p = this.l / this.ml, a = p < .1 ? p * 10 * this.op : p > .8 ? (1 - p) * 5 * this.op : this.op; ctx.beginPath(); ctx.arc(this.x, this.y, this.sz, 0, Math.PI * 2); ctx.fillStyle = `rgba(${gc()},${a})`; ctx.fill() } }
+            function init() { resize(); pts = Array.from({ length: N }, () => new P()); anim() }
+            function anim() { ctx.clearRect(0, 0, W, H); pts.forEach(p => { p.up(); p.dr() }); const c = gc(); for (let i = 0; i < pts.length; i++)for (let j = i + 1; j < pts.length; j++) { const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = Math.sqrt(dx * dx + dy * dy); if (d < 120) { ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.strokeStyle = `rgba(${c},${(1 - d / 120) * .1})`; ctx.lineWidth = .5; ctx.stroke() } } requestAnimationFrame(anim) }
+            addEventListener('resize', resize); init()
+        })();
+
+        /* ====== SCROLL PROGRESS ====== */
+        addEventListener('scroll', () => {
+            const sp = document.getElementById('sp');
+            const p = (scrollY / (document.body.scrollHeight - innerHeight)) * 100;
+            sp.style.width = p + '%';
+            document.getElementById('nav').classList.toggle('sc2', scrollY > 30);
+        });
+
+        /* ====== SMOOTH SCROLL WITH OFFSET ====== */
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                const id = a.getAttribute('href');
+                if (id === '#') return;
+                const el = document.querySelector(id);
+                if (!el) return;
+                e.preventDefault();
+                const offset = el.getBoundingClientRect().top + scrollY - 80;
+                window.scrollTo({ top: offset, behavior: 'smooth' });
+                cmm();
+            });
+        });
+
+        /* ====== THEME ====== */
+        let isDark = true;
+        document.getElementById('tglBtn').addEventListener('click', () => {
+            document.body.classList.add('ttx'); isDark = !isDark;
+            document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+            document.getElementById('tglI').textContent = isDark ? '🌙' : '☀️';
+            setTimeout(() => document.body.classList.remove('ttx'), 600);
+        });
+
+        /* ====== MOBILE MENU ====== */
+        document.getElementById('hbgBtn').addEventListener('click', () => document.getElementById('mm').classList.toggle('open'));
+        function cmm() { document.getElementById('mm').classList.remove('open') }
+
+        /* ====== SCROLL REVEAL ====== */
+        const ro = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in') }) }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.rv,.rl,.rr').forEach(el => ro.observe(el));
+
+        /* ====== COUNTERS ====== */
+        function aC(el, t) { const d = 2000, s = performance.now(); function u(n) { const p = Math.min((n - s) / d, 1), e = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(t * e) + '+'; if (p < 1) requestAnimationFrame(u); else el.textContent = t + '+' } requestAnimationFrame(u) }
+        const co = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting && !e.target.dataset.done) { e.target.dataset.done = '1'; aC(e.target, +e.target.dataset.target) } }) }, { threshold: .5 });
+        document.querySelectorAll('.counter').forEach(el => co.observe(el));
+
+        /* ====== TILT ====== */
+        document.querySelectorAll('.svc,.wc,.indc').forEach(c => {
+            c.addEventListener('mousemove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `translateY(-8px) rotateX(${-y * 4}deg) rotateY(${x * 4}deg)` });
+            c.addEventListener('mouseleave', () => { if (!c.classList.contains('active')) c.style.transform = '' });
+        });
+
+        /* ====== PARALLAX ====== */
+        addEventListener('scroll', () => {
+            const s = scrollY, b = document.querySelector('.hbgg'), g = document.querySelector('.hgr');
+            if (b) b.style.transform = `translateY(${s * .3}px)`;
+            if (g) g.style.transform = `translateY(${s * .15}px)`;
+        });
+
+        /* ====== ACTIVE NAV ====== */
+        const secs = [...document.querySelectorAll('section[id]')], nls = [...document.querySelectorAll('.nls a')];
+        addEventListener('scroll', () => {
+            let cur = ''; secs.forEach(s => { if (scrollY >= s.offsetTop - 100) cur = s.id });
+            nls.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + cur) });
+        });
+
+        /* ====== STAGGER ====== */
+        document.querySelectorAll('.svg .svc,.whg .wc,.indg .indc').forEach((c, i) => { c.style.transitionDelay = `${(i % 4) * .1}s` });
+
+        /* ====== TOAST ====== */
+        function showToast(msg, type = 'info') {
+            const t = document.getElementById('toast');
+            t.innerHTML = `<span>${type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️'}</span>${msg}`;
+            t.className = 'toast ' + type + ' show';
+            setTimeout(() => t.classList.remove('show'), 4500);
+        }
+
+        /* ====== FORM VALIDATION ====== */
+        function clearErr(id) { document.getElementById(id).classList.remove('err'); document.getElementById(id + '-err').classList.remove('show') }
+        function showErr(id, msg) { document.getElementById(id).classList.add('err'); const e = document.getElementById(id + '-err'); if (msg) e.textContent = msg; e.classList.add('show') }
+
+        function submitForm() {
+            const email = document.getElementById('cemail').value.trim();
+            const phone = document.getElementById('cphone').value.trim();
+            let valid = true;
+
+            if (!email && !phone) {
+                showErr('cemail', 'Please provide at least your email or mobile number.');
+                showErr('cphone', 'Please provide at least your email or mobile number.');
+                valid = false;
+            } else {
+                if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showErr('cemail', 'Please enter a valid email address.'); valid = false }
+                if (phone && phone.replace(/[\s\+\-\(\)]/g, '').length < 8) { showErr('cphone', 'Please enter a valid mobile number.'); valid = false }
+            }
+
+            if (!valid) { showToast('Please fix the errors and try again.', 'error'); return }
+
+            const fn = document.getElementById('cfn').value.trim();
+            const ln = document.getElementById('cln').value.trim();
+            const co2 = document.getElementById('cco').value.trim();
+            const svc = document.getElementById('csvc').value;
+            const msg = document.getElementById('cmsg').value.trim();
+            const name = (fn + ' ' + ln).trim() || 'A visitor';
+
+            const btn = document.getElementById('csubmit');
+            btn.textContent = '⏳ Sending...'; btn.disabled = true;
+
+            setTimeout(() => {
+                if (email) {
+                    const sub = encodeURIComponent(`New Enquiry from ${name} — NPNG Tech Works Website`);
+                    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nCompany: ${co2}\nService: ${svc}\nMessage: ${msg}`);
+                    window.open(`mailto:karthik102305@gmail.com?subject=${sub}&body=${body}`, '_blank');
+                    showToast('Email draft opened! Your inquiry has been prepared.', 'success');
+                } else if (phone) {
+                    const waNum = '9025481616';
+                    const waMsg = encodeURIComponent(`Hi NPNG Tech Works! I'm ${name}.\n\nService: ${svc || 'General Inquiry'}\nCompany: ${co2}\n\nMessage: ${msg || 'I would like to learn more about your Zoho services.'}`);
+                    window.open(`https://wa.me/${waNum}?text=${waMsg}`, '_blank');
+                    showToast('WhatsApp opened! Your message has been prepared.', 'success');
+                }
+                btn.innerHTML = '✅ Message Sent Successfully!'; btn.style.background = 'linear-gradient(135deg,#059669,#10b981)';
+                setTimeout(() => { btn.innerHTML = 'Send Message &amp; Get Free Consultation →'; btn.style.background = ''; btn.disabled = false }, 5000);
+            }, 1200);
+        }
+
+        /* ====== INDUSTRIES INTERACTIVE ====== */
+        const indData = {
+            manufacturing: { name: 'Manufacturing', ico: '🏭', grad: 'linear-gradient(135deg,#1a0a3d,#4a1fa8,#6b35e8)', tag: 'Smart Factory & Production', desc: 'Transform your manufacturing operations with intelligent automation connecting every step from procurement to delivery. Get real-time visibility across your entire production lifecycle with custom Zoho applications.', cases: [{ ico: '⚙️', t: 'Production Workflow Management', d: 'Custom Zoho Creator apps for work orders, quality checks, and production scheduling' }, { ico: '📦', t: 'Inventory & BOM Control', d: 'Real-time stock tracking, automated reorder points, multi-warehouse management with Zoho Inventory' }, { ico: '💰', t: 'Financial Operations', d: 'GST-compliant costing, invoicing, and vendor payments via Zoho Books' }], prods: ['Zoho Creator', 'Zoho Inventory', 'Zoho Books', 'Zoho People'], stats: ['35% Less Downtime', '60% Faster Orders', '99% Accuracy'] },
+            healthcare: { name: 'Healthcare', ico: '🏥', grad: 'linear-gradient(135deg,#0a1f0a,#1a5c1a,#28a028)', tag: 'Patient-Centric Digital Health', desc: 'Digitize every patient touchpoint from registration to discharge. Our Zoho-powered healthcare solutions improve care quality, reduce administrative burden, and ensure compliance with healthcare regulations.', cases: [{ ico: '👤', t: 'Patient Journey Automation', d: 'Seamless appointment booking, reminders, and follow-ups with Zoho CRM' }, { ico: '💊', t: 'Clinical Workflow Apps', d: 'Custom Zoho Creator apps for patient records, prescriptions, and lab results' }, { ico: '👥', t: 'Staff & HR Management', d: 'Doctor scheduling, attendance, and payroll automation with Zoho People' }], prods: ['Zoho CRM', 'Zoho Creator', 'Zoho People', 'Zoho Books'], stats: ['60% Better Patient Experience', '40% Less Admin Time', '100% Compliance'] },
+            retail: { name: 'Retail & E-Commerce', ico: '🛒', grad: 'linear-gradient(135deg,#1a0a00,#5c3000,#c06000)', tag: 'Omnichannel Retail Excellence', desc: 'Unify your online and offline retail operations with intelligent inventory management, automated replenishment, and a single customer view across all channels — powered by the Zoho ecosystem.', cases: [{ ico: '📦', t: 'Multi-Channel Inventory', d: 'Real-time stock across locations with automated reorder via Zoho Inventory' }, { ico: '🤝', t: 'Customer Loyalty & CRM', d: 'Unified customer profiles, loyalty programs, and targeted campaigns with Zoho CRM' }, { ico: '📊', t: 'Financial Reconciliation', d: 'Automated GST invoicing, payment tracking, and P&L reporting with Zoho Books' }], prods: ['Zoho Inventory', 'Zoho CRM', 'Zoho Books', 'Zoho Creator'], stats: ['50% Faster Fulfillment', '3x Customer Retention', 'Zero Stockouts'] },
+            realestate: { name: 'Real Estate', ico: '🏗️', grad: 'linear-gradient(135deg,#0d1a3d,#1a3580,#2550c8)', tag: 'Property Intelligence Platform', desc: 'From lead capture to property handover — digitize your entire real estate business. Track leads, automate documentation, manage commissions, and give clients a premium portal experience.', cases: [{ ico: '🎯', t: 'Lead Pipeline & Sales Automation', d: 'Multi-source lead capture with automated follow-ups and deal tracking via Zoho CRM' }, { ico: '📄', t: 'Document Automation', d: 'Automated agreement generation, e-signatures, and compliance docs with Zoho Creator' }, { ico: '💰', t: 'Commission & Payment Tracking', d: 'Agent commissions, payment schedules, and financial reporting via Zoho Books' }], prods: ['Zoho CRM', 'Zoho Creator', 'Zoho Books', 'Zoho People'], stats: ['60% Faster Lead Response', '85% Docs Automated', '40% More Sales Closures'] },
+            education: { name: 'Education', ico: '🎓', grad: 'linear-gradient(135deg,#1a0a2e,#4a1a80,#7a2ecc)', tag: 'Smart Campus Management', desc: 'Build a connected educational institution with automated admissions, fee collection, attendance tracking, and performance management — all integrated through custom Zoho applications.', cases: [{ ico: '📋', t: 'Admissions & Enrollment', d: 'Digital application forms, document collection, and status tracking with Zoho Creator' }, { ico: '💰', t: 'Fee Collection & Finance', d: 'Automated fee reminders, online payments, and financial reporting with Zoho Books' }, { ico: '👥', t: 'Staff Management & Payroll', d: 'Teacher scheduling, performance reviews, and payroll with Zoho People & Payroll' }], prods: ['Zoho Creator', 'Zoho Books', 'Zoho People', 'Zoho CRM'], stats: ['70% Admin Time Saved', '95% Fee Collection Rate', '100% Digital Processes'] },
+            professional: { name: 'Professional Services', ico: '💼', grad: 'linear-gradient(135deg,#001a1a,#005c5c,#009999)', tag: 'Billable Excellence Platform', desc: 'Maximize billable hours, streamline project delivery, and delight clients with a fully integrated professional services platform built on the Zoho ecosystem.', cases: [{ ico: '📋', t: 'Project Delivery & Tracking', d: 'Milestones, task management, and resource allocation with Zoho Projects' }, { ico: '🤝', t: 'Client Relationship Management', d: 'Proposals, contract management, and client communication with Zoho CRM' }, { ico: '💰', t: 'Timesheet & Billing', d: 'Automated time tracking, invoicing, and expense management with Zoho Books' }], prods: ['Zoho Projects', 'Zoho CRM', 'Zoho Books', 'Zoho People'], stats: ['30% More Billable Hours', '50% Faster Invoicing', '25% Project Margin Boost'] },
+            finance: { name: 'Finance & Banking', ico: '🏦', grad: 'linear-gradient(135deg,#1a1000,#5c3800,#a86800)', tag: 'Compliant Financial Operations', desc: 'Build compliant, efficient financial operations with automated workflows for loan processing, KYC management, regulatory reporting, and customer onboarding — all within the secure Zoho ecosystem.', cases: [{ ico: '📄', t: 'Loan Processing Automation', d: 'Digital applications, credit scoring workflows, and approval pipelines with Zoho Creator' }, { ico: '👤', t: 'KYC & Customer Onboarding', d: 'Digital document collection, verification, and account setup automation' }, { ico: '📊', t: 'Regulatory Reporting', d: 'Automated compliance reports, audit trails, and regulatory submissions' }], prods: ['Zoho Creator', 'Zoho CRM', 'Zoho Books', 'Zoho People'], stats: ['60% Faster Onboarding', '80% Compliance Automation', 'Zero Manual Errors'] },
+            logistics: { name: 'Logistics & Transport', ico: '🚚', grad: 'linear-gradient(135deg,#0a0a1a,#1a2a5c,#2040a8)', tag: 'Connected Supply Chain', desc: 'Optimize fleet utilization, reduce delivery times, and delight customers with real-time tracking — all powered by custom Zoho applications that connect your entire logistics ecosystem.', cases: [{ ico: '🚛', t: 'Fleet & Route Management', d: 'Vehicle tracking, maintenance scheduling, and route optimization with Zoho Creator' }, { ico: '📦', t: 'Order & Delivery Tracking', d: 'Real-time shipment status, customer notifications, and POD management' }, { ico: '💰', t: 'Freight & Billing Automation', d: 'Automated freight invoicing, expense tracking, and financial reporting with Zoho Books' }], prods: ['Zoho Creator', 'Zoho Inventory', 'Zoho Books', 'Zoho CRM'], stats: ['25% Fuel Cost Reduction', '40% On-Time Delivery', '50% Less Manual Work'] }
+        };
+
+        let activeInd = null;
+        function openInd(el) {
+            const key = el.dataset.ind;
+            document.querySelectorAll('.indc').forEach(c => { c.classList.remove('active'); c.style.transform = '' });
+            if (activeInd === key) { closeInd(); return }
+            activeInd = key; el.classList.add('active');
+            const d = indData[key]; if (!d) return;
+            document.getElementById('indVisBg').style.background = d.grad;
+            document.getElementById('indVisIco').textContent = d.ico;
+            document.getElementById('indContent').innerHTML = `
+    <div class="ind-tag">${d.tag}</div>
+    <div class="ind-title">${d.name}</div>
+    <div class="ind-desc">${d.desc}</div>
+    <div class="ind-cases">${d.cases.map(c => `<div class="ind-case"><div class="ind-case-ico">${c.ico}</div><div class="ind-case-body"><strong>${c.t}</strong>${c.d}</div></div>`).join('')}</div>
+    <div class="ind-prods">${d.prods.map(p => `<span class="ind-prod">${p}</span>`).join('')}</div>
+    <a href="#contact" class="ind-cta" onclick="closeInd()">Discuss Your ${d.name} Project →</a>`;
+            const panel = document.getElementById('indPanel');
+            panel.classList.add('open');
+            setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+        }
+        function closeInd() {
+            document.getElementById('indPanel').classList.remove('open');
+            document.querySelectorAll('.indc').forEach(c => { c.classList.remove('active') });
+            activeInd = null;
+        }
+
+        /* ====== CHATBOT ====== */
+        const cbResponses = {
+            services: [
+                "We specialize in 9 Zoho products: Zoho Creator (custom apps), Zoho CRM (sales), Zoho Books (accounting), Zoho People (HR), Zoho Projects, Zoho Payroll, Zoho Cliq, Zoho Inventory, and Zoho Desk (support). Which one interests you? 🚀",
+                "We cover the full Zoho ecosystem! From CRM to custom app development - we build solutions tailored to your exact business needs."
+            ],
+
+            pricing: [
+                "Our pricing depends on the scope and complexity of your Zoho implementation. Projects typically range from ₹50K for simple configurations to ₹5L+ for full enterprise transformations. Would you like a free consultation to get an accurate estimate?",
+                "We offer competitive India-based pricing with global quality. Contact us for a custom quote - we always start with a free discovery call!"
+            ],
+
+            timeline: [
+                "Most Zoho implementations go live in 2-8 weeks depending on complexity:\n• Simple CRM/Books setup: 2-3 weeks\n• Custom Creator apps: 4-6 weeks\n• Full ecosystem transformation: 8-12 weeks.",
+                "Our agile delivery ensures faster implementation than industry average. We've gone from scoping to go-live in as little as 6 weeks!"
+            ],
+
+            demo: [
+                "Absolutely! We offer free 30-minute demos of any Zoho product. Just fill out the contact form and mention Demo Request - our team will reach out within 4 hours!",
+                "We'd love to show you what's possible. Head to our contact form and drop a message - we'll schedule a personalized demo at your convenience."
+            ],
+
+            crm: [
+                "Zoho CRM is our most popular implementation! We customize it for your sales process with:\n✅ Lead pipeline automation\n✅ Automated follow-ups\n✅ Custom dashboards\n✅ WhatsApp & email integration\n\nWant to know more?"
+            ],
+
+            books: [
+                "Zoho Books is perfect for Indian businesses with full GST compliance! We set up:\n✅ Automated GST filing\n✅ Bank reconciliation\n✅ Purchase order workflows\n✅ Multi-currency support\n\nSaving clients hours every month on average!"
+            ],
+
+            creator: [
+                "Zoho Creator lets us build custom apps for any business process! Examples:\n✅ Field service management\n✅ Asset tracking\n✅ Approval workflows\n✅ Customer portals\n✅ Manufacturing ERP\n\nIf you can imagine it, we can build it!"
+            ],
+
+            contact: [
+                "You can reach us at:\n📧 hello@npngtechworks.com\n📞 +91 9025481616\n📍 Chennai, Tamil Nadu, India\n\nOr just fill out the contact form on this page! We reply within 4 hours."
+            ],
+
+            hello: [
+                "Hello! 👋 I'm NPNG's Zoho assistant. How can I help you today? You can ask about our services, pricing, timelines, or any specific Zoho product!",
+                "Hi there! Great to meet you! Ask me anything about our Zoho solutions - I'm here to help! 😊"
+            ],
+
+            default: [
+                "Great question! For detailed information, I'd recommend reaching out to our team directly via the contact form - they typically respond within 4 hours.\n\nAlternatively, you can ask me about our services, pricing, timelines, or specific Zoho products like CRM, Books, or Creator!",
+                "I want to make sure you get the most accurate answer! Please fill out our contact form and our Zoho experts will personally respond. Meanwhile, feel free to ask about our services or pricing!"
+            ]
+        };
+
+        function getCbReply(msg) {
+            const m = msg.toLowerCase();
+            if (m.includes('service') || m.includes('zoho') || m.includes('product')) return cbResponses.services[Math.floor(Math.random() * cbResponses.services.length)];
+            if (m.includes('price') || m.includes('cost') || m.includes('pricing') || m.includes('rate') || m.includes('fee')) return cbResponses.pricing[Math.floor(Math.random() * cbResponses.pricing.length)];
+            if (m.includes('time') || m.includes('long') || m.includes('duration') || m.includes('week')) return cbResponses.timeline[Math.floor(Math.random() * cbResponses.timeline.length)];
+            if (m.includes('demo') || m.includes('trial') || m.includes('show')) return cbResponses.demo[Math.floor(Math.random() * cbResponses.demo.length)];
+            if (m.includes('crm') || m.includes('sales') || m.includes('lead')) return cbResponses.crm[0];
+            if (m.includes('book') || m.includes('account') || m.includes('gst') || m.includes('invoice')) return cbResponses.books[0];
+            if (m.includes('creator') || m.includes('app') || m.includes('custom')) return cbResponses.creator[0];
+            if (m.includes('contact') || m.includes('reach') || m.includes('email') || m.includes('phone')) return cbResponses.contact[0];
+            if (m.includes('hello') || m.includes('hi') || m.includes('hey') || m.includes('good')) return cbResponses.hello[Math.floor(Math.random() * cbResponses.hello.length)];
+            return cbResponses.default[Math.floor(Math.random() * cbResponses.default.length)];
+        }
+
+        let cbOpen = false;
+        function toggleCb() {
+            cbOpen = !cbOpen;
+            document.getElementById('cbPanel').classList.toggle('open', cbOpen);
+            document.getElementById('cbBadge').style.display = cbOpen ? 'none' : 'flex';
+            if (cbOpen) setTimeout(() => document.getElementById('cbInput').focus(), 400);
+        }
+
+        function addCbMsg(txt, role) {
+            const m = document.getElementById('cbMsgs');
+            const div = document.createElement('div'); div.className = 'cb-msg ' + role;
+            if (role === 'bot') { div.innerHTML = `<div class="cb-av2">🤖</div><div class="cb-bubble">${txt.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}</div>` }
+            else { div.innerHTML = `<div class="cb-bubble">${txt}</div>` }
+            m.appendChild(div); m.scrollTop = m.scrollHeight;
+        }
+
+        function sendCbMsg() {
+            const inp = document.getElementById('cbInput'); const txt = inp.value.trim(); if (!txt) return;
+            addCbMsg(txt, 'usr'); inp.value = '';
+            document.getElementById('cbChips').style.display = 'none';
+            const typing = document.getElementById('cbTyping'); typing.classList.add('show');
+            const m = document.getElementById('cbMsgs'); m.scrollTop = m.scrollHeight;
+            setTimeout(() => { typing.classList.remove('show'); addCbMsg(getCbReply(txt), 'bot') }, 1200 + Math.random() * 600);
+        }
+
+        function sendChip(el) { const txt = el.textContent; document.getElementById('cbInput').value = txt; sendCbMsg() }
+        function cbKeyPress(e) { if (e.key === 'Enter') sendCbMsg() }
+
+        /* ====== STAGGER SVC CARDS ====== */
+        document.querySelectorAll('.svg .svc,.whg .wc,.indg .indc').forEach((c, i) => { c.style.transitionDelay = `${(i % 3) * .12}s` });
+    </script>
+</body>
+
+</html>
